@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나만의 수학 학습 튜터</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header>
+            <h2>수학 학습 챗봇 🧮</h2>
+            <div class="tone-selector">
+                <label><input type="radio" name="tone" value="friendly" checked> 상냥한 튜터</label>
+                <label><input type="radio" name="tone" value="strict"> 엄격한 튜터</label>
+            </div>
+        </header>
+        
+        <main id="chat-box" class="chat-box">
+            <div class="message bot">안녕! 수학 문제 중 헷갈리는 게 있다면 언제든 물어봐. 사진을 올려도 좋아.</div>
+        </main>
+
+        <div class="input-area">
+            <input type="file" id="image-upload" accept="image/*" style="display: none;">
+            <label for="image-upload" class="upload-btn">📷</label>
+            <span id="file-name" class="file-name"></span>
+            
+            <input type="text" id="user-input" placeholder="질문을 입력하세요..." onkeypress="handleEnter(event)">
+            <button onclick="sendMessage()">전송</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
