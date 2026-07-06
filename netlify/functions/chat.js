@@ -10,7 +10,7 @@ exports.handler = async function(event, context) {
         const { message, image, tone } = body;
 
         const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
-        const model = genAI.getGenerativeModel({ model: "gemini-1.5-pro-latest" });
+        const model = genAI.getGenerativeModel({ model: "gemini-latest" });
         
         let toneInstruction = tone === "friendly" 
             ? "너는 학생을 따뜻하게 격려하고 공감해 주는 다정한 수학 선생님이야. '요/조' 폰을 사용해."
